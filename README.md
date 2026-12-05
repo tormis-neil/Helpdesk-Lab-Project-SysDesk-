@@ -20,6 +20,7 @@ The purpose of this portfolio is to showcase practical, real-world competencies 
 | **INC8522084** | `Network > VPN` | **VPN Connected but Internal File Share Unreachable**<br>`\\NL-FS-02\Projects` timed out while email and HR portal worked | `P2 High` | • VPN Gateway & Route Analysis<br>• DNS / Path Diagnostics (`nslookup`, `tracert`)<br>• Hypothesis-Driven Troubleshooting<br>• Side-Effect Verification | [**View Case Study ➡️**](tickets/003-vpn-internal-issue/README.md) |
 | **INC9233520** | `Access > Monitoring request` | **Manager Requests Team Member's Browsing History**<br>Unauthorized employee monitoring inquiry with request for secrecy | `P3 Moderate` | • Data Privacy & Ethics Enforcement<br>• Role & Authority Verification<br>• Policy-Based Escalation (HR)<br>• Boundary Defense & De-escalation | [**View Case Study ➡️**](tickets/004-identity-monitoring-request/README.md) |
 | **INC9207926** | `Software > Windows Update` | **Machine Hasn't Updated in Months (Failing Compliance)**<br>Error `0x800f0922` caused by disconnected VPN Kill Switch | `P3 Moderate` | • Endpoint Patch Management<br>• Windows Update Error Triage (`0x800f0922`)<br>• VPN Kill Switch & Network Security<br>• Full Verification to "Up to Date" | [**View Case Study ➡️**](tickets/005-machine-update/README.md) |
+| **INC8903714** | `Network > Wi-Fi` | **Laptop Won't Connect to Office Wi-Fi After Desk Move**<br>Stale `Northline-ENG` auto-connect profile blocked `Northline-Corp` | `P3 Moderate` | • Deskside Support (Offline Endpoint)<br>• Saved Wi-Fi Profile & Auto-Connect Triage<br>• WPA2-Enterprise Reconnection<br>• CLI Verification (`ipconfig`, `ping`) | [**View Case Study ➡️**](tickets/006-laptop-wifi/README.md) |
 
 ---
 
@@ -33,13 +34,13 @@ The purpose of this portfolio is to showcase practical, real-world competencies 
 - **Enterprise Network & Sharing:** Diagnosing shared network drive (`SMB/CIFS`) issues, mapped drives, and IP subnet scoping.
 - **VPN Troubleshooting & Security:** Comparing a server's resolved IP against each VPN gateway's routed networks, and identifying client security controls (VPN Kill Switch) causing update and internet isolation.
 - **Endpoint Patch Management:** Diagnosing Windows Update error codes (`0x800f0922`), resolving update queue stalls, restoring patch compliance, and verifying end-to-end installation states.
-- **Command-Line Diagnostics:** `ipconfig /all`, `nslookup`, `Test-NetConnection -Port`, and `tracert` to check DNS, port reachability, and the network path.
+- **Command-Line Diagnostics:** `ipconfig /all`, `ping`, `nslookup`, `Test-NetConnection -Port`, and `tracert` to check DHCP/DNS, port reachability, and the network path.
 - **Data Privacy & Governance:** Enforcing acceptable use and surveillance boundaries, protecting personally identifiable information (PII), and verifying authorization before releasing user activity records.
 - **Operating Systems & Hardware:** Troubleshooting Windows workstations, SlatePads/tablets, peripherals, and device management.
 
 ### 2. Service Desk Tools & Operations
 - **Ticketing & Incident Management:** Utilizing enterprise ticket consoles (SysDesk) to manage ticket states (`Assigned`, `Work in Progress`, `Pending`, `Escalated`, `Resolved / Solved Permanently`).
-- **Remote Desktop & Touch Support:** Requesting consent and navigating remote control sessions on enterprise tablet devices to inspect configuration settings.
+- **Remote Desktop, Touch & Deskside Support:** Requesting consent and conducting remote control sessions or deskside visits for offline endpoints to inspect and repair configurations.
 - **Communication & Mail Systems:** Managing asynchronous communications via corporate email (`NorthMail`).
 - **Standardized Escalation & Closure Notes:** Documenting structured ticket resolutions using the **ITIL / SBAR** format (Cause, Action Taken, Multi-layer Verification).
 
@@ -86,9 +87,12 @@ Helpdesk-Lab-Project-SysDesk-/
     ├── 004-identity-monitoring-request/       # Ticket INC9233520 Case Study
     │   ├── README.md                          # Detailed Case Study & Technical Analysis
     │   └── screenshots/                       # Step-by-step visual proofs (01 - 05)
-    └── 005-machine-update/                    # Ticket INC9207926 Case Study
+    ├── 005-machine-update/                    # Ticket INC9207926 Case Study
+    │   ├── README.md                          # Detailed Case Study & Technical Analysis
+    │   └── screenshots/                       # Step-by-step visual proofs (01 - 11)
+    └── 006-laptop-wifi/                       # Ticket INC8903714 Case Study
         ├── README.md                          # Detailed Case Study & Technical Analysis
-        └── screenshots/                       # Step-by-step visual proofs (01 - 11)
+        └── screenshots/                       # Step-by-step visual proofs (01 - 10)
 ```
 
 ---
