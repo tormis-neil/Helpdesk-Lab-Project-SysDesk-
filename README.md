@@ -21,6 +21,7 @@ The purpose of this portfolio is to showcase practical, real-world competencies 
 | **INC9233520** | `Access > Monitoring request` | **Manager Requests Team Member's Browsing History**<br>Unauthorized employee monitoring inquiry with request for secrecy | `P3 Moderate` | • Data Privacy & Ethics Enforcement<br>• Role & Authority Verification<br>• Policy-Based Escalation (HR)<br>• Boundary Defense & De-escalation | [**View Case Study ➡️**](tickets/004-identity-monitoring-request/README.md) |
 | **INC9207926** | `Software > Windows Update` | **Machine Hasn't Updated in Months (Failing Compliance)**<br>Error `0x800f0922` caused by disconnected VPN Kill Switch | `P3 Moderate` | • Endpoint Patch Management<br>• Windows Update Error Triage (`0x800f0922`)<br>• VPN Kill Switch & Network Security<br>• Full Verification to "Up to Date" | [**View Case Study ➡️**](tickets/005-machine-update/README.md) |
 | **INC8903714** | `Network > Wi-Fi` | **Laptop Won't Connect to Office Wi-Fi After Desk Move**<br>Stale `Northline-ENG` auto-connect profile blocked `Northline-Corp` | `P3 Moderate` | • Deskside Support (Offline Endpoint)<br>• Saved Wi-Fi Profile & Auto-Connect Triage<br>• WPA2-Enterprise Reconnection<br>• CLI Verification (`ipconfig`, `ping`) | [**View Case Study ➡️**](tickets/006-laptop-wifi/README.md) |
+| **INC6157073** | `Network > Connectivity` | **Docked Laptop Stuck on APIPA After DHCP Timeout**<br>`169.254.23.11` with `DNS_PROBE_FINISHED_NXDOMAIN` after re-docking | `P3 Moderate` | • DHCP & APIPA Troubleshooting<br>• IP / DNS Layer Diagnosis<br>• Deskside Support (Offline Endpoint)<br>• CLI Remediation (`ipconfig /release`, `/renew`) | [**View Case Study ➡️**](tickets/007-dhcp-issue/README.md) |
 
 ---
 
@@ -34,7 +35,8 @@ The purpose of this portfolio is to showcase practical, real-world competencies 
 - **Enterprise Network & Sharing:** Diagnosing shared network drive (`SMB/CIFS`) issues, mapped drives, and IP subnet scoping.
 - **VPN Troubleshooting & Security:** Comparing a server's resolved IP against each VPN gateway's routed networks, and identifying client security controls (VPN Kill Switch) causing update and internet isolation.
 - **Endpoint Patch Management:** Diagnosing Windows Update error codes (`0x800f0922`), resolving update queue stalls, restoring patch compliance, and verifying end-to-end installation states.
-- **Command-Line Diagnostics:** `ipconfig /all`, `ping`, `nslookup`, `Test-NetConnection -Port`, and `tracert` to check DHCP/DNS, port reachability, and the network path.
+- **DHCP & APIPA Troubleshooting:** Recognizing `169.254.x.x` fallback addresses, distinguishing missing DHCP leases from DNS outages (`DNS_PROBE_FINISHED_NXDOMAIN`), and verifying full lease renewal.
+- **Command-Line Diagnostics:** `ipconfig /all`, `ipconfig /release`, `ipconfig /renew`, `ping`, `nslookup`, `Test-NetConnection -Port`, and `tracert` to check DHCP/DNS, port reachability, and the network path.
 - **Data Privacy & Governance:** Enforcing acceptable use and surveillance boundaries, protecting personally identifiable information (PII), and verifying authorization before releasing user activity records.
 - **Operating Systems & Hardware:** Troubleshooting Windows workstations, SlatePads/tablets, peripherals, and device management.
 
@@ -90,9 +92,12 @@ Helpdesk-Lab-Project-SysDesk-/
     ├── 005-machine-update/                    # Ticket INC9207926 Case Study
     │   ├── README.md                          # Detailed Case Study & Technical Analysis
     │   └── screenshots/                       # Step-by-step visual proofs (01 - 11)
-    └── 006-laptop-wifi/                       # Ticket INC8903714 Case Study
+    ├── 006-laptop-wifi/                       # Ticket INC8903714 Case Study
+    │   ├── README.md                          # Detailed Case Study & Technical Analysis
+    │   └── screenshots/                       # Step-by-step visual proofs (01 - 10)
+    └── 007-dhcp-issue/                        # Ticket INC6157073 Case Study
         ├── README.md                          # Detailed Case Study & Technical Analysis
-        └── screenshots/                       # Step-by-step visual proofs (01 - 10)
+        └── screenshots/                       # Step-by-step visual proofs (01 - 09)
 ```
 
 ---
